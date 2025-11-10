@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLUE FLAME | Editing Resources</title>
+  <link rel="stylesheet" href="newstyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" type="image/x-icon" href="./559894770_17887171104363107_216503215599981377_n.png">
+</head>
+
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <video autoplay muted loop id="loader-video">
+      <source src="./" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="blueflame.html" class="logo">
+      <img src="./559894770_17887171104363107_216503215599981377_n.png" alt="Blue Flame Logo" />
+      <span>BLUE FLAME</span>
+    </a>
+    <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+  </div>
+
+  <!-- Sidebar -->
+  <header id="sidebar">
+    <nav>
+      <a href="blueflame.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="./ae-plugin.html"><i class="fa-solid fa-plug"></i> AE Plugin</a>
+      <a href="cracksoftwar.html"><i class="fa-solid fa-lock-open"></i> Cracked Software</a>
+      <a href="./preset.html"><i class="fa-solid fa-folder-open"></i> Presets / Project Files</a>
+      <a href="./tutorials.html"><i class="fa-solid fa-graduation-cap"></i> Tutorials</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="faq">
+      <p class="intro">
+        Welcome to <strong><i class="fa-solid fa-fire"></i> BLUE FLAME</strong> — your one-stop hub for free editing resources, plugins, and tools used by professional editors.
+        Everything here is completely <strong>free</strong> and trusted by the editing community.
+        You can also learn how to use <strong><i class="fa-solid fa-bolt"></i> After Effects</strong>, install plugins, and improve your editing skills directly from this website.
+      </p>
+
+      <h2><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</h2>
+
+      <div class="faq-box">
+        <details>
+          <summary><i class="fa-solid fa-shield-halved"></i> Are these plugins/software safe?</summary>
+          <p>Yes, these links have been used by countless editors and are safe. The only issues usually come from not following the crack instructions correctly.</p>
+        </details>
+
+        <details>
+          <summary><i class="fa-solid fa-xmark"></i> I still get a red X, I thought these were cracked?</summary>
+          <p>They are! Try reinstalling the software and carefully follow the included “read me” or “installation guide.” You can also use trusted editing sites linked below — just scan files before installing for safety.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Join Blue Flame Section ===== -->
+    <section class="join-section">
+      <h2><i class="fa-solid fa-users"></i> Join the BLUE FLAME Community</h2>
+      <p>Connect with other editors, share your work, and get exclusive editing resources.</p>
+
+      <div class="join-buttons">
+        <a href="discord.gg/blueflame" class="join-btn discord"><i class="fa-brands fa-discord"></i> Join Server</a>
+        <a href="https://www.instagram.com/blue_flame_unit/" target="_blank" class="join-btn instagram"><i class="fa-brands fa-instagram"></i> Follow Instagram</a>
+        <a href="https://wa.me/08077667927" target="_blank" class="join-btn whatsapp"><i class="fa-brands fa-whatsapp"></i> Join WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Script -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const sidebar = document.getElementById('sidebar');
+    const body = document.body;
+
+    toggle.addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+      body.classList.toggle('sidebar-collapsed');
+      toggle.innerHTML = sidebar.classList.contains('collapsed')
+        ? '<i class="fa-solid fa-bars"></i>'
+        : '<i class="fa-solid fa-xmark"></i>';
+    });
+
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('loader');
+      loader.style.opacity = '0';
+      setTimeout(() => loader.style.display = 'none', 500);
+    });
+  </script>
+
+  <script src="./bf.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLUE FLAME | Presets & Project Files</title>
+  <link rel="stylesheet" href="newstyle.css" />
+  <link rel="stylesheet" href="preset.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" type="image/x-icon" href="./559894770_17887171104363107_216503215599981377_n.png">
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="blueflame.html" class="logo">
+      <img src="./559894770_17887171104363107_216503215599981377_n.png" alt="Blue Flame Logo" />
+      <span>BLUE FLAME</span>
+    </a>
+    <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+  </div>
+
+  <!-- Sidebar -->
+  <header id="sidebar">
+    <nav>
+      <a href="blueflame.html"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="ae-plugin.html"><i class="fa-solid fa-plug"></i> AE Plugin</a>
+      <a href="cracksoftwar.html"><i class="fa-solid fa-lock-open"></i> Cracked Software</a>
+      <a href="preset.html" class="active"><i class="fa-solid fa-folder-open"></i> Presets / Project Files</a>
+      <a href="tutorials.html"><i class="fa-solid fa-graduation-cap"></i> Tutorials</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="preset-section">
+      <h1><i class="fa-solid fa-folder-open"></i> Presets & Project Files</h1>
+      <p class="preset-intro">
+        Explore and download free After Effects presets and project files.  
+        Preview the look before downloading!
+      </p>
+
+      <div class="preset-grid">
+        <!-- Example Preset 1 -->
+        <div class="preset-card">
+          <img src="./precet image/pfp1_00000.png" alt="Preset 1 Preview" />
+          <h3>Velocity Glow Preset</h3>
+          <div class="preset-buttons">
+            <a href="./downloads/velocity-glow.zip" class="btn"><i class="fa-solid fa-download"></i> Download</a>
+            <a href="./images/preset1.jpg" target="_blank" class="btn view"><i class="fa-solid fa-eye"></i> View</a>
+          </div>
+        </div>
+
+        <!-- Example Preset 2 -->
+        <div class="preset-card">
+          <img src="./precet image/cc no cc_00206.png" alt="Preset 2 Preview" />
+          <h3>Dark Anime CC Project</h3>
+          <div class="preset-buttons">
+            <a href="./precet image/VYLOX DARK CC.ffx" class="btn"><i class="fa-solid fa-download"></i> Download</a>
+            <a href="./precet image/cc no cc_00206.png" class="btn view"><i class="fa-solid fa-eye"></i> View</a>
+          </div>
+        </div>
+
+        <!-- Example Preset 3 -->
+        <div class="preset-card">
+          <img src="./images/preset3.jpg" alt="Preset 3 Preview" />
+          <h3>Shake + Motion Pack</h3>
+          <div class="preset-buttons">
+            <a href="./downloads/shake-pack.zip" class="btn"><i class="fa-solid fa-download"></i> Download</a>
+            <a href="./images/preset3.jpg" target="_blank" class="btn view"><i class="fa-solid fa-eye"></i> View</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+
+  <!-- Script -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const sidebar = document.getElementById('sidebar');
+    const body = document.body;
+
+    toggle.addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+      body.classList.toggle('sidebar-collapsed');
+      toggle.innerHTML = sidebar.classList.contains('collapsed')
+        ? '<i class="fa-solid fa-bars"></i>'
+        : '<i class="fa-solid fa-xmark"></i>';
+    });
+  </script>
+</body>
+</html>

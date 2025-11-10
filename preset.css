@@ -1,0 +1,103 @@
+/* ===== Preset Page ===== */
+.preset-section {
+  margin-top: 100px;
+  text-align: center;
+  color: #fff;
+}
+
+.preset-section h1 {
+  font-size: 26px;
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+.preset-intro {
+  color: #ccc;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+/* ===== Grid ===== */
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* ===== Card Style ===== */
+.preset-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.1);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.preset-card:hover {
+  background: rgba(0, 191, 255, 0.1);
+  transform: translateY(-5px);
+}
+
+.preset-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  object-fit: cover;
+  height: 160px;
+}
+
+.preset-card h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: #00bfff;
+}
+
+/* ===== Buttons ===== */
+.preset-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(0, 191, 255, 0.2);
+  border: 1px solid rgba(0, 191, 255, 0.4);
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: rgba(0, 191, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn.view {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn.view:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .preset-grid {
+    gap: 20px;
+  }
+
+  .preset-card img {
+    height: 140px;
+  }
+
+  .preset-card h3 {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLUE FLAME | AE Plugins</title>
+  <link rel="stylesheet" href="newstyle.css" />
+  <link rel="stylesheet" href="ae-plugin.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a href="blueflame.html" class="logo">
+      <img src="./559894770_17887171104363107_216503215599981377_n.png" alt="Blue Flame Logo" />
+      <span>BLUE FLAME</span>
+    </a>
+    <div class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+  </div>
+
+  <!-- Sidebar -->
+  <header id="sidebar">
+    <nav>
+      <a href="blueflame.html"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="ae-plugin.html" class="active"><i class="fa-solid fa-plug"></i> AE Plugin</a>
+      <a href="./cracksoftwar.html"><i class="fa-solid fa-lock-open"></i> Cracked Software</a>
+      <a href="preset.html"><i class="fa-solid fa-folder-open"></i> Presets / Project Files</a>
+      <a href="tutorials.html"><i class="fa-solid fa-graduation-cap"></i> Tutorials</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="plugin-section">
+      <h1><i class="fa-solid fa-plug"></i> After Effects Plugin Collection</h1>
+      <p class="plugin-intro">
+        Explore verified After Effects plugins for Windows and macOS — all organized by developer.
+      </p>
+
+      <!-- Windows Plugins -->
+      <div class="plugin-category">
+        <h2><i class="fa-brands fa-windows"></i> Windows Plugins</h2>
+
+        <ul>
+          <li><strong>BorisFX Collection</strong></li>
+          <li><a href="#">BorisFX Continuum Complete 2019–2025</a></li>
+          <li><a href="#">Lockdown</a></li>
+          <li><a href="#">Mocha Pro</a></li>
+          <li><a href="#">Sapphire 2020–2025</a></li>
+
+          <li><strong>Red Giant</strong></li>
+          <li><a href="#">Trapcode Suite 2024</a></li>
+          <li><a href="#">Magic Bullet Looks 2024</a></li>
+          <li><a href="#">Universe 2024</a></li>
+          <li><a href="#">VFX Suite</a></li>
+
+          <li><strong>RE:Vision Effects</strong></li>
+          <li><a href="#">Twixtor 8.0.4</a></li>
+          <li><a href="#">ReelSmart Motion Blur (RSMB)</a></li>
+
+          <li><strong>Video Copilot</strong></li>
+          <li><a href="#">Element 3D</a></li>
+          <li><a href="#">Saber</a></li>
+          <li><a href="#">Twitch</a></li>
+          <li><a href="#">Optical Flares v1.3.8</a></li>
+
+          <li><strong>Other Plugins</strong></li>
+          <li><a href="#">Deep Glow v2.1</a></li>
+          <li><a href="#">Flow v1.5.2</a></li>
+          <li><a href="#">RTFX</a></li>
+          <li><a href="#">SpeedX</a></li>
+          <li><a href="#">Type Array</a></li>
+        </ul>
+      </div>
+
+      <!-- macOS Plugins -->
+      <div class="plugin-category">
+        <h2><i class="fa-brands fa-apple"></i> macOS Plugins</h2>
+
+        <ul>
+          <li><strong>BorisFX Collection</strong></li>
+          <li><a href="#">BorisFX Continuum Complete 2019</a></li>
+          <li><a href="#">Sapphire 2025</a></li>
+
+          <li><strong>Red Giant</strong></li>
+          <li><a href="#">Magic Bullet Looks 16</a></li>
+          <li><a href="#">Trapcode</a></li>
+          <li><a href="#">Universe</a></li>
+
+          <li><strong>RE:Vision Effects</strong></li>
+          <li><a href="#">RSMB</a></li>
+          <li><a href="#">Twixtor</a></li>
+
+          <li><strong>Video Copilot</strong></li>
+          <li><a href="#">Element 3D</a></li>
+          <li><a href="#">Saber</a></li>
+          <li><a href="#">Twitch</a></li>
+
+          <li><strong>Other Plugins</strong></li>
+          <li><a href="#">Deep Glow v1.5.5</a></li>
+          <li><a href="#">Flow v1.4.2</a></li>
+          <li><a href="#">SpeedX</a></li>
+          <li><a href="#">Text Box 2</a></li>
+          <li><a href="#">RTFX</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Script -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const sidebar = document.getElementById('sidebar');
+    const body = document.body;
+
+    toggle.addEventListener('click', () => {
+      sidebar.classList.toggle('collapsed');
+      body.classList.toggle('sidebar-collapsed');
+      toggle.innerHTML = sidebar.classList.contains('collapsed')
+        ? '<i class="fa-solid fa-bars"></i>'
+        : '<i class="fa-solid fa-xmark"></i>';
+    });
+  </script>
+</body>
+</html>

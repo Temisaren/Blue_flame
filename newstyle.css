@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #001a33 0%, #000 100%);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background 0.4s ease;
+}
+
+/* ===== Loader ===== */
+#loader {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: opacity 0.5s ease;
+}
+
+#loader-video {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+/* ===== Top Bar ===== */
+.top-bar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 65px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  z-index: 999;
+}
+
+/* ===== Logo ===== */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #00bfff;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.logo:hover {
+  color: #66d9ff;
+}
+
+/* ===== Menu Toggle ===== */
+.menu-toggle {
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  display: none;
+}
+
+.menu-toggle:hover {
+  color: #00bfff;
+}
+
+/* ===== Sidebar ===== */
+#sidebar {
+  position: fixed;
+  top: 65px;
+  left: 0;
+  width: 230px;
+  height: calc(100vh - 65px);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  padding-top: 30px;
+  transition: 0.4s ease;
+  z-index: 900;
+}
+
+#sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 400;
+  padding: 12px 25px;
+  transition: 0.3s ease;
+}
+
+#sidebar nav a:hover,
+#sidebar nav a.active {
+  background: rgba(0, 191, 255, 0.15);
+  color: #00bfff;
+  transform: translateX(5px);
+}
+
+/* ===== Sidebar collapsed (mobile toggle) ===== */
+#sidebar.collapsed {
+  left: -230px;
+}
+
+/* ===== Main Content ===== */
+main {
+  margin-left: 230px;
+  padding: 100px 60px;
+  transition: margin-left 0.4s ease;
+  animation: fadeIn 1s ease forwards;
+}
+
+body.sidebar-collapsed main {
+  margin-left: 0;
+}
+
+/* ===== FAQ Section ===== */
+.faq {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.intro strong {
+  color: #00bfff;
+}
+
+/* ===== FAQ Boxes ===== */
+.faq-box details {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  margin: 15px 0;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.1);
+}
+
+.faq-box details:hover {
+  background: rgba(0, 191, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.faq-box summary {
+  color: #00bfff;
+  font-weight: 500;
+  font-size: 16px;
+  list-style: none;
+}
+
+.faq-box p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #00bfff;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #001122;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ===== Responsive for Tablets & Mobile ===== */
+@media (max-width: 1024px) {
+  main {
+    padding: 90px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  #sidebar {
+    width: 230px;
+    left: -230px;
+  }
+
+  #sidebar:not(.collapsed) {
+    left: 0;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 90px 25px;
+  }
+
+  .intro {
+    font-size: 14px;
+  }
+
+  .faq-box summary {
+    font-size: 15px;
+  }
+
+  .faq-box p {
+    font-size: 13px;
+  }
+}
+
+/* ===== Tap Feedback (mobile) ===== */
+@media (hover: none) {
+  #sidebar nav a:active {
+    background: rgba(0, 191, 255, 0.2);
+    color: #00bfff;
+  }
+}
+
+/* ===== Join Section ===== */
+.join-section {
+  text-align: center;
+  margin-top: 80px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 50px 25px;
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.15);
+  backdrop-filter: blur(15px);
+  animation: fadeIn 1s ease forwards;
+}
+
+.join-section h2 {
+  color: #00bfff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.join-section p {
+  color: #ccc;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.join-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.join-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 15px;
+  color: #fff;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.join-btn i {
+  font-size: 18px;
+}
+
+/* ===== Individual Button Styles ===== */
+.discord {
+  background: rgba(0, 102, 255, 0.2);
+  border: 1px solid rgba(0, 102, 255, 0.4);
+}
+
+.discord:hover {
+  background: rgba(0, 102, 255, 0.35);
+  transform: translateY(-3px);
+}
+
+.instagram {
+  background: rgba(225, 48, 108, 0.2);
+  border: 1px solid rgba(225, 48, 108, 0.4);
+}
+
+.instagram:hover {
+  background: rgba(225, 48, 108, 0.35);
+  transform: translateY(-3px);
+}
+
+.whatsapp {
+  background: rgba(37, 211, 102, 0.2);
+  border: 1px solid rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp:hover {
+  background: rgba(37, 211, 102, 0.35);
+  transform: translateY(-3px);
+}
+
+/* ===== Responsive Join Section ===== */
+@media (max-width: 600px) {
+  .join-section {
+    padding: 40px 20px;
+  }
+
+  .join-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
